@@ -1,6 +1,6 @@
-# © 2026 Strategos. All rights reserved.
-# zakon — stub package. Redirects to zakon-zulu.
-# See: https://github.com/ShadowStrike-CTF/shadowstrike-suite
+# Zakon — Forensic civil and regulatory review and output.
+# © 2026 Strategos Pty Ltd. All rights reserved.
+# Aut Viam Inveniam Aut Faciam
 
 try:
     from zakon_zulu import *  # noqa: F401, F403
