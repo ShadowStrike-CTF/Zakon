@@ -1,3 +1,3 @@
-# Zakon — Forensic civil and regulatory review and output.
+# Zakon — Strategos tool. Coming soon.
 # © 2026 Strategos Pty Ltd. All rights reserved.
 # Aut Viam Inveniam Aut Faciam
