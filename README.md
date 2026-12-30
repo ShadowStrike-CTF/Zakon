@@ -1,6 +1,6 @@
 # Zakon
 
-Forensic civil and regulatory review and output. Part of the Strategos Suite.
+Strategos tool. Coming soon.
 
 GitHub: https://github.com/ShadowStrike-CTF/zakon
 
